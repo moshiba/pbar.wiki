@@ -119,3 +119,17 @@ Returns
 -------
 out  : decorated iterator.
 ```
+- public interface: (SOME SUBSET ONLY)
+  - `__del__`: calls `close()`
+  - `__iter__`:
+  - `__len__`:
+  - `clear`: clears current bar display
+  - `close`: cleanup and (if leave=False)close the progressbar
+  - `update`:
+- private but seems interesting: run **`python3 -c "from tqdm import tqdm; print(dir(tqdm))"`** to get full list
+  - [`display`](https://github.com/tqdm/tqdm/blob/69179d8bf877aa8df49324cd59ae44dcc1422fce/tqdm/std.py#L1403): displays msg by sth
+  - [`reflesh`](https://github.com/tqdm/tqdm/blob/69179d8bf877aa8df49324cd59ae44dcc1422fce/tqdm/std.py#L1275): force refresh the display of this bar
+  - [`reset`](https://github.com/tqdm/tqdm/blob/69179d8bf877aa8df49324cd59ae44dcc1422fce/tqdm/std.py#L1308): reset to 0 iterations for repeated use
+  - `unpause`
+  - `update`:manually update the progress bar, useful for streams
+  - `write`
