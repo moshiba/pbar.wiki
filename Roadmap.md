@@ -1,0 +1,2 @@
+- Reduce unnecessary GUI updates by introducing sleeping mechanism or monitor threads
+  - in essence, is to separate rendering and the underlying counting, which I should have done at the beginning
